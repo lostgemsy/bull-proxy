@@ -1,16 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 1440 900">
-<foreignObject width="100%" height="100%">
-<div xmlns="http://www.w3.org/1999/xhtml" style="margin:0;width:100%;height:100%;background:#07080a;color:#f7f8fa;font-family:Inter,Arial,sans-serif;padding:70px">
-<h1 style="font-size:64px;letter-spacing:-3px;margin:0">HOHOGAMES</h1>
-<p style="color:#8b9099;max-width:650px">Fast, clean game hub. No popup, alert, redirect, or external loader is built into this homepage.</p>
-<div style="margin-top:35px;border:1px solid #24272e;border-radius:16px;padding:22px;background:#101216">
-<b>Game library</b>
-<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px">
-<div style="border:1px solid #24272e;border-radius:12px;padding:18px">Action Arena<br/><small style="color:#777">Fast-paced multiplayer</small></div>
-<div style="border:1px solid #24272e;border-radius:12px;padding:18px">Pixel Runner<br/><small style="color:#777">Classic arcade action</small></div>
-<div style="border:1px solid #24272e;border-radius:12px;padding:18px">Neon Drift<br/><small style="color:#777">Speed through the night</small></div>
-<div style="border:1px solid #24272e;border-radius:12px;padding:18px">Block Battle<br/><small style="color:#777">Build and compete</small></div>
-</div></div>
+<foreignObject x="0" y="0" width="1440" height="900">
+<div xmlns="http://www.w3.org/1999/xhtml" style="margin:0;width:100%;height:100%;overflow:auto;background:#07080a;color:#f7f8fa;font-family:Inter,Arial,sans-serif">
+<style>
+*{box-sizing:border-box}body{margin:0}button,input{font:inherit}button{cursor:pointer}
+.page{min-height:100%;padding:34px 42px;background:radial-gradient(800px 420px at 50% -180px,rgba(255,255,255,.10),transparent 70%),#07080a}
+.header{height:58px;display:flex;align-items:center;gap:22px;border-bottom:1px solid #20232a}
+.brand{font-weight:900;letter-spacing:2px;font-size:19px}.tag{color:#686e78;font-size:9px;letter-spacing:2px;margin-left:8px}
+.nav{display:flex;gap:6px}.nav button{border:1px solid transparent;background:transparent;color:#858b95;padding:7px 11px;border-radius:8px}.nav button.active,.nav button:hover{color:#fff;background:#121419;border-color:#252931}
+.search{margin-left:auto;width:300px}.search input{width:100%;height:36px;border:1px solid #24272e;border-radius:9px;background:#101216;color:#fff;padding:0 12px;outline:none}.search input:focus{border-color:#424752}
+.hero{max-width:1250px;margin:0 auto;padding:72px 0 38px;display:grid;grid-template-columns:1.2fr .8fr;gap:35px}.eyebrow{font-size:10px;letter-spacing:3px;color:#777d87;margin-bottom:15px}h1{font-size:clamp(48px,7vw,82px);line-height:.9;letter-spacing:-4px;margin:0}.lead{max-width:650px;color:#858b95;line-height:1.7;margin-top:20px}
+.panel{border:1px solid #252931;border-radius:18px;background:linear-gradient(145deg,#12151a,#0c0e11);padding:25px}.panel strong{font-size:30px}.panel p{color:#7e848e;font-size:12px;line-height:1.7}.status{font-size:11px;color:#aab0b8}.status i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#a8e6b8;margin-right:7px}
+.library{max-width:1250px;margin:0 auto;padding-bottom:50px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.top h2{font-size:16px;margin:0}.count{font-size:10px;color:#676d77;letter-spacing:1px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.card{border:1px solid #23262d;border-radius:14px;background:linear-gradient(145deg,#111318,#090a0c);padding:17px;min-height:170px;position:relative}.card:hover{border-color:#3a3e47}.icon{width:42px;height:42px;border:1px solid #292d35;border-radius:11px;display:grid;place-items:center;font-size:11px;font-weight:900;background:#15181d}.card h3{font-size:14px;margin:17px 0 4px}.card p{font-size:11px;color:#707680;margin:0}.play{position:absolute;right:14px;bottom:14px;border:1px solid #343840;background:#f3f4f6;color:#08090b;border-radius:8px;padding:7px 10px;font-size:10px;font-weight:900}.play:hover{background:#fff}.empty{display:none;border:1px dashed #292d34;border-radius:12px;padding:38px;text-align:center;color:#707680}
+.footer{max-width:1250px;margin:0 auto;border-top:1px solid #20232a;padding:23px 0;color:#555b65;font-size:10px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.panel{display:none}.grid{grid-template-columns:repeat(2,1fr)}.nav{display:none}.search{width:42vw}}
+@media(max-width:560px){.page{padding:20px 17px}.header{gap:12px}.tag{display:none}.search{width:45vw}.hero{padding:50px 0 28px}.grid{grid-template-columns:1fr}h1{letter-spacing:-2px}}
+</style>
+<div class="page">
+<header class="header">
+<div class="brand">HOHOGAMES <span class="tag">GAME HUB</span></div>
+<nav class="nav">
+<button class="active" data-filter="all" type="button">Home</button>
+<button data-filter="action" type="button">Action</button>
+<button data-filter="arcade" type="button">Arcade</button>
+<button data-filter="featured" type="button">Featured</button>
+</nav>
+<div class="search"><input id="q" type="search" placeholder="Search games…" autocomplete="off"/></div>
+</header>
+<section class="hero">
+<div><div class="eyebrow">HOHO / PLAY / DISCOVER</div><h1>YOUR GAME<br/>STARTS HERE.</h1><p class="lead">A clean HOHOGAMES hub. This page contains no popup service, no alert, no confirm dialog, no prompt, no new-window launcher, and no external loader.</p></div>
+<div class="panel"><strong>HOHOGAMES</strong><p>Buttons on this page only filter or search the library. They do not open windows or redirects.</p><div class="status"><i></i>Popup-free interface</div></div>
+</section>
+<section class="library">
+<div class="top"><h2>Game library</h2><span id="count" class="count">8 GAMES</span></div>
+<div id="grid" class="grid">
+<article class="card" data-name="action arena" data-cat="action featured"><div class="icon">AA</div><h3>Action Arena</h3><p>Fast-paced multiplayer</p><button class="play" type="button" data-game="Action Arena">PLAY</button></article><article class="card" data-name="pixel runner" data-cat="arcade featured"><div class="icon">PR</div><h3>Pixel Runner</h3><p>Classic arcade action</p><button class="play" type="button" data-game="Pixel Runner">PLAY</button></article><article class="card" data-name="neon drift" data-cat="arcade"><div class="icon">ND</div><h3>Neon Drift</h3><p>Speed through the night</p><button class="play" type="button" data-game="Neon Drift">PLAY</button></article><article class="card" data-name="block battle" data-cat="action"><div class="icon">BB</div><h3>Block Battle</h3><p>Build and compete</p><button class="play" type="button" data-game="Block Battle">PLAY</button></article><article class="card" data-name="sky strike" data-cat="action featured"><div class="icon">SS</div><h3>Sky Strike</h3><p>Arcade combat</p><button class="play" type="button" data-game="Sky Strike">PLAY</button></article><article class="card" data-name="gravity lab" data-cat="arcade"><div class="icon">GL</div><h3>Gravity Lab</h3><p>Physics-based puzzles</p><button class="play" type="button" data-game="Gravity Lab">PLAY</button></article><article class="card" data-name="racing rush" data-cat="action"><div class="icon">RR</div><h3>Racing Rush</h3><p>Quick competitive races</p><button class="play" type="button" data-game="Racing Rush">PLAY</button></article><article class="card" data-name="mini quest" data-cat="featured"><div class="icon">MQ</div><h3>Mini Quest</h3><p>Short adventures</p><button class="play" type="button" data-game="Mini Quest">PLAY</button></article>
 </div>
-</foreignObject></svg>
+<div id="empty" class="empty">No games match your search.</div>
+</section>
+<footer class="footer">HOHOGAMES <span style="float:right">No popup / no alert / no redirect</span></footer>
+</div>
+<script>
+(function(){
+const q=document.getElementById("q"), cards=[...document.querySelectorAll(".card")], count=document.getElementById("count"), empty=document.getElementById("empty");
+let filter="all";
+function render(){
+ const term=(q.value||"").trim().toLowerCase(); let n=0;
+ cards.forEach(c=>{
+  const ok=(!term||c.dataset.name.includes(term))&&(filter==="all"||c.dataset.cat.split(" ").includes(filter));
+  c.style.display=ok?"block":"none"; if(ok)n++;
+ });
+ count.textContent=n+" GAME"+(n===1?"":"S"); empty.style.display=n?"none":"block";
+}
+q.addEventListener("input",render);
+document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",function(){
+ document.querySelectorAll(".nav button").forEach(x=>x.classList.remove("active")); this.classList.add("active"); filter=this.dataset.filter; render();
+}));
+document.querySelectorAll(".play").forEach(b=>b.addEventListener("click",function(){
+ // Intentionally no launcher, popup, redirect, alert, prompt, confirm, or new window.
+}));
+render();
+})();
+</script>
+</div>
+</foreignObject>
+</svg>
