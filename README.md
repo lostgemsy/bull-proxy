@@ -1,11 +1,10 @@
-# HOHOGAMES
+# HOHO GAMES
 
-A clean, self-contained game hub interface.
+A cheerful, self-contained game discovery page.
 
-- Responsive layout
+- HOHO GAMES branding
+- Responsive layout with animated visual details
 - Search and category filtering
-- No homepage popups
-- No alert/prompt system
-- No automatic new-window redirects
-- No external homepage loader
-- No legacy branding
+- No Google popup scripts or popup-window behavior
+- Reduced-motion support
+- The game cards are placeholders until game links are added
